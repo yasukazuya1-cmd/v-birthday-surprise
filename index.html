@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#17121d">
+<title>A Little Birthday Surprise 🌷</title>
+<style>
+:root{--bg:#17121d;--panel:#211a29;--pink:#ffb8d0;--rose:#f47fa9;--cream:#fff0f5;--muted:#c9b8c8;--mint:#a8e6cf;--line:#493448}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 15% 0%,#39243a 0,transparent 32rem),radial-gradient(circle at 90% 35%,#29203d 0,transparent 28rem),var(--bg);color:var(--cream);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden}
+button{font:inherit;cursor:pointer}.mono{font-family:ui-monospace,SFMono-Regular,Consolas,monospace}.wrap{width:min(980px,92vw);margin:auto}.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;color:var(--muted);font-size:.88rem}.brand{color:var(--pink);font-weight:700}.pill{border:1px solid var(--line);border-radius:999px;padding:7px 12px;background:#ffffff08;color:var(--cream)}
+.hero{min-height:76vh;display:grid;place-items:center;text-align:center;padding:55px 0 70px}.terminal{width:min(620px,100%);margin:0 auto 28px;text-align:left;background:#100d15;border:1px solid #584054;border-radius:14px;box-shadow:0 18px 65px #0006;overflow:hidden}.termbar{display:flex;gap:7px;padding:12px 14px;border-bottom:1px solid #382b3d}.dot{width:9px;height:9px;border-radius:50%;background:#ff8da9}.dot:nth-child(2){background:#ffd58a}.dot:nth-child(3){background:#9de4bd}.termtext{padding:15px 18px;color:#d9cbdc;font-size:.9rem}.pink{color:var(--pink)}.green{color:var(--mint)}h1{font-size:clamp(2.5rem,8vw,5.3rem);line-height:1.05;letter-spacing:-.055em;margin:10px 0 16px}.hero p{max-width:580px;margin:0 auto;color:var(--muted);font-size:1.08rem}.cta{margin-top:28px;border:0;border-radius:999px;background:linear-gradient(120deg,#ffb8d0,#f28fb7);color:#291725;font-weight:800;padding:13px 22px;box-shadow:0 8px 30px #f47fa944}.section{padding:62px 0}.eyebrow{color:var(--rose);font: .82rem ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}h2{font-size:clamp(1.8rem,5vw,2.8rem);line-height:1.15;margin:8px 0 12px}.sub{color:var(--muted);max-width:650px}.panel{background:linear-gradient(145deg,#281f30,#1e1926);border:1px solid var(--line);border-radius:22px;padding:clamp(18px,4vw,30px);box-shadow:0 18px 50px #0002}
+.garden{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;align-items:end;min-height:230px;padding:22px 8px 0}.tulip{height:190px;display:flex;align-items:end;justify-content:center;position:relative;transform-origin:bottom;animation:sway 4s ease-in-out infinite}.tulip:nth-child(2n){animation-delay:-1.2s}.stem{position:absolute;bottom:0;width:5px;height:112px;background:linear-gradient(#78c99a,#397c65);border-radius:8px}.leaf{position:absolute;bottom:48px;width:38px;height:16px;background:#68b88a;border-radius:100% 0 100% 0;transform:rotate(-25deg);left:calc(50% - 38px)}.leaf.right{left:50%;transform:rotate(35deg) scaleX(-1);bottom:72px}.bloom{position:absolute;bottom:103px;width:57px;height:63px}.petal{position:absolute;bottom:0;left:17px;width:24px;height:52px;border-radius:70% 70% 35% 35%;transform-origin:bottom center;background:var(--c);box-shadow:inset -5px -3px 0 #0001}.petal:nth-child(1){transform:rotate(-34deg)}.petal:nth-child(2){transform:rotate(-17deg)}.petal:nth-child(3){transform:rotate(0)}.petal:nth-child(4){transform:rotate(17deg)}.petal:nth-child(5){transform:rotate(34deg)}@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(3deg)}}.garden-caption{text-align:center;color:var(--muted);font-size:.9rem;margin-top:8px}
+.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.softbtn{border:1px solid #68475e;background:#ffffff0a;color:var(--cream);border-radius:12px;padding:10px 15px}.softbtn:hover{background:#ffffff18}.letter{max-width:650px;margin:auto;text-align:center}.envelope{margin:22px auto 0;width:min(300px,80vw);height:190px;position:relative;border:1px solid #a85d80;border-radius:12px;background:linear-gradient(145deg,#f8a9c7,#d875a4);box-shadow:0 16px 35px #0004;display:grid;place-items:center;color:#4b2038;overflow:hidden}.envelope:before{content:"";position:absolute;inset:0;background:linear-gradient(145deg,transparent 49%,#ef9cbd 50%),linear-gradient(35deg,transparent 49%,#f7b5ce 50%)}.seal{z-index:1;border:2px solid #fff0f5;border-radius:50%;width:48px;height:48px;display:grid;place-items:center;background:#b84e7c;color:white;font-size:1.3rem;box-shadow:0 3px 12px #7a285566}.lettertext{display:none;text-align:left;white-space:pre-wrap;color:#f9eaf1;margin-top:18px;line-height:1.85}.lettertext.open{display:block;animation:fade .6s}@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+.cakearea{text-align:center}.cake{width:230px;height:185px;margin:26px auto 10px;position:relative}.plate{position:absolute;bottom:10px;left:8px;width:214px;height:18px;border-radius:50%;background:#e8b8d0}.layer{position:absolute;left:30px;width:170px;height:58px;background:linear-gradient(90deg,#f6a7c7,#ffe0eb,#ec8ab2);border-radius:12px 12px 18px 18px;box-shadow:inset 0 -8px #d96f9b}.layer.bottom{bottom:27px}.layer.top{bottom:78px;left:45px;width:140px;height:48px;background:linear-gradient(90deg,#f9c5d9,#fff0f5,#f2a8c5)}.icing{position:absolute;bottom:112px;left:45px;width:140px;height:18px;background:#fff0f5;border-radius:50%}.candle{position:absolute;bottom:126px;left:111px;width:9px;height:39px;background:repeating-linear-gradient(45deg,#fff 0 5px,#f28bb2 5px 10px);border-radius:3px}.flame{position:absolute;bottom:164px;left:109px;width:13px;height:19px;background:radial-gradient(ellipse at 50% 70%,#fff7ad 0 25%,#ffb34d 50%,#ff6c70 75%);border-radius:50% 50% 50% 0;transform:rotate(-45deg);filter:drop-shadow(0 0 9px #ffb34d);animation:flicker .5s infinite alternate}.flame.off{display:none}@keyframes flicker{to{transform:rotate(-40deg) scale(.85)}}.cakehint{color:var(--muted);font-size:.9rem}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:20px}.photo{aspect-ratio:1/1;border:1px dashed #98627e;border-radius:15px;background:linear-gradient(135deg,#38273c,#211a29);display:grid;place-items:center;text-align:center;color:#d8b7ca;overflow:hidden;position:relative}.photo img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}.photo span{padding:12px}.photo input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%}
+footer{text-align:center;padding:40px 0 55px;color:#a995aa;font-size:.85rem}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#fff0f5;color:#3b2032;padding:10px 17px;border-radius:999px;box-shadow:0 8px 30px #0005;transition:.3s;z-index:5}.toast.show{opacity:1;transform:translate(-50%,0)}.confetti{position:fixed;top:-15px;width:8px;height:13px;z-index:10;animation:fall 3s linear forwards}@keyframes fall{to{transform:translateY(110vh) rotate(720deg);opacity:0}}
+@media(max-width:600px){.garden{grid-template-columns:repeat(5,1fr);gap:0;transform:scale(.94);transform-origin:center}.tulip{height:165px}.gallery{grid-template-columns:repeat(2,1fr)}.top{font-size:.75rem}}
+</style>
+</head>
+<body>
+<header class="wrap top"><div class="brand mono">♡ little_surprise.exe</div><button class="pill mono" id="musicBtn" aria-pressed="false">♫ music: off</button></header>
+<main>
+<section class="hero wrap">
+ <div>
+  <div class="terminal mono"><div class="termbar"><i class="dot"></i><i class="dot"></i><i class="dot"></i></div><div class="termtext"><div><span class="green">guest@birthday</span>:~$ run surprise.sh</div><div id="typing" class="pink">Loading something lovely...</div><div><span class="green">✓</span> happiness.exe successfully launched</div></div></div>
+  <div class="eyebrow">a tiny corner of the internet, made for you</div>
+  <h1>Happy Birthday,<br><span class="pink" id="herName">V</span> <span aria-hidden="true">✿</span></h1>
+  <p>One little website. A whole bunch of flowers. And a reminder that the world is a bit brighter with you in it.</p>
+  <button class="cta" onclick="document.querySelector('#flowers').scrollIntoView({behavior:'smooth'})">Open your little surprise ↓</button>
+ </div>
+</section>
+<section class="section wrap" id="flowers"><div class="panel">
+ <div class="eyebrow">01 / virtual_flower_delivery</div><h2>A garden, just for you. <span class="pink">🌷</span></h2><p class="sub">I couldn't hand you a whole garden, so here's a little one that fits in your screen. Each tulip is a tiny birthday wish.</p>
+ <div class="garden" id="garden"></div><div class="garden-caption">A colourful bunch, picked especially for you.</div>
+ <div class="actions" style="justify-content:center"><button class="softbtn" id="bloomBtn">✿ Make the garden bloom again</button><button class="softbtn" id="eggBtn">sudo make-me-smile</button></div>
+ </div></section>
+<section class="section wrap"><div class="panel letter">
+ <div class="eyebrow">02 / encrypted_message.txt</div><h2>A little letter, just for you</h2><p class="sub" style="margin:auto">Some things deserve more than a notification. Tap the envelope when you're ready.</p>
+ <button class="envelope" id="envelope" aria-label="Open birthday letter"><span class="seal">♡</span></button>
+ <div class="lettertext" id="letterText">Hey V! 💗
+
+Happy birthday!
+
+It's funny to think that two years ago, our friendship began with a simple hello in the Arcade GC on Plato. You reached out first, and I don't think either of us knew that one little message would turn into two years of conversations, games, random moments and memories that I would end up cherishing.
+
+We've shared so many little things since then — playing together in GCs, talking in our Plato DMs, and all those ordinary moments that somehow became special just because we were sharing them. I'm really glad that hello happened.
+
+I know life has become busier for you with work and everything else, so you don't get to come online as often as before. But I notice that you still make time to drop by whenever you can, and I genuinely appreciate that. You've always been kind and caring, and I hope you know that your effort never goes unnoticed. I also hope you never feel like you have to squeeze yourself into a busy day just to be around. I'm happy whenever our paths cross, even if it's only for a little while.
+
+One of my favourite recent memories is getting to spend time together during your vacation. Watching the movie you recommended was such a good time, and listening to songs together on Spotify made it even nicer. They're simple memories, maybe, but they're the kind I look back on with a smile. I really enjoyed having that time together.
+
+Thank you for being you, for the kindness you show, for the conversations, the laughs, the games, the recommendations, and for making time whenever life allows it. I'm grateful for the friendship we've built over these two years, and I hope we get to make many more memories — at our own pace, whenever we can.
+
+I hope this new year of your life brings you happiness, good health, exciting opportunities, peaceful days, and plenty of reasons to smile. I hope you get time for yourself, get to do the things you love, and that life is gentle with you.
+
+Have the loveliest birthday, V. You deserve all the good things coming your way. 🌷
+
+— Your friend, who's really glad that hello turned into a friendship</div>
+ <div class="actions" style="justify-content:center"><button class="softbtn" id="letterBtn">Open the letter 💌</button></div>
+ </div></section>
+<section class="section wrap"><div class="panel cakearea">
+ <div class="eyebrow">03 / birthday_protocol</div><h2>Make a wish! 🎂</h2><p class="sub" style="margin:auto">Every birthday needs a cake. Tap the flame to make a wish and blow out the candle.</p>
+ <div class="cake"><div class="plate"></div><div class="layer bottom"></div><div class="layer top"></div><div class="icing"></div><div class="candle"></div><button class="flame" id="flame" aria-label="Blow out candle"></button></div>
+ <div class="cakehint" id="cakeHint">One tap. One wish. Infinite possibilities.</div><div class="actions" style="justify-content:center"><button class="softbtn" id="relight">Relight candle</button></div>
+ </div></section>
+<section class="section wrap"><div class="panel">
+ <div class="eyebrow">04 / memory_cache</div><h2>A little photo gallery</h2><p class="sub">Add your favourite pictures here before sharing the website. Tap any square to choose a photo from your device.</p>
+ <div class="gallery">
+  <label class="photo"><span>＋<br>memory_01.jpg</span><input type="file" accept="image/*"></label>
+  <label class="photo"><span>＋<br>memory_02.jpg</span><input type="file" accept="image/*"></label>
+  <label class="photo"><span>＋<br>memory_03.jpg</span><input type="file" accept="image/*"></label>
+  <label class="photo"><span>＋<br>memory_04.jpg</span><input type="file" accept="image/*"></label>
+  <label class="photo"><span>＋<br>memory_05.jpg</span><input type="file" accept="image/*"></label>
+  <label class="photo"><span>＋<br>memory_06.jpg</span><input type="file" accept="image/*"></label>
+ </div>
+ </div></section>
+</main>
+<footer class="wrap mono">made with <span class="pink">♡</span>, a little code, and lots of birthday wishes<br><span id="footerLine">console.log("you deserve a lovely day");</span></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const $=s=>document.querySelector(s);
+const colours=['#f48bb5','#f7c65d','#b79be8','#f28c75','#8dc9d7','#f3a6cf','#d5a2e8'];
+function makeFlowers(){const g=$('#garden');g.innerHTML='';for(let i=0;i<7;i++){const c=colours[i%colours.length],el=document.createElement('div');el.className='tulip';el.innerHTML=`<div class="stem"></div><div class="leaf"></div><div class="leaf right"></div><div class="bloom" style="--c:${c}">${[0,1,2,3,4].map(()=>'<i class="petal"></i>').join('')}</div>`;g.append(el)}}
+makeFlowers();
+function toast(t){const e=$('#toast');e.textContent=t;e.classList.add('show');setTimeout(()=>e.classList.remove('show'),2400)}
+$('#bloomBtn').onclick=()=>{makeFlowers();toast('A fresh bunch, just for you 🌷')};
+$('#eggBtn').onclick=()=>{toast('✨ Easter egg found: you are someone’s favourite notification.');$('#footerLine').textContent='// secret unlocked: keep being brilliant';};
+function toggleLetter(){const t=$('#letterText');t.classList.toggle('open');$('#letterBtn').textContent=t.classList.contains('open')?'Close the letter':'Open the letter 💌';}
+$('#letterBtn').onclick=toggleLetter;$('#envelope').onclick=()=>{if(!$('#letterText').classList.contains('open'))toggleLetter();};
+$('#flame').onclick=()=>{$('#flame').classList.add('off');$('#cakeHint').textContent='Wish sent to the universe. May it find its way to you. ✨';confetti();};
+$('#relight').onclick=()=>{$('#flame').classList.remove('off');$('#cakeHint').textContent='One tap. One wish. Infinite possibilities.'};
+function confetti(){for(let i=0;i<65;i++){const e=document.createElement('i');e.className='confetti';e.style.left=Math.random()*100+'vw';e.style.background=colours[i%colours.length];e.style.animationDelay=Math.random()*.8+'s';document.body.append(e);setTimeout(()=>e.remove(),4000)}}
+document.querySelectorAll('.photo input').forEach(input=>input.addEventListener('change',e=>{const f=e.target.files[0];if(!f)return;const label=e.target.closest('.photo');let img=label.querySelector('img');if(!img){img=document.createElement('img');label.append(img)}img.src=URL.createObjectURL(f);label.querySelector('span').style.display='none'}));
+// Gentle original synthesized ambient notes; starts only after a user taps the music control.
+let audio=null,playing=false,timer=null;
+function startMusic(){const C=window.AudioContext||window.webkitAudioContext;if(!C){toast('Audio is not supported in this browser.');return}audio=audio||new C();audio.resume();const notes=[261.63,329.63,392,329.63,293.66,349.23,440,349.23];let n=0;timer=setInterval(()=>{const osc=audio.createOscillator(),gain=audio.createGain();osc.type='sine';osc.frequency.value=notes[n++%notes.length];gain.gain.setValueAtTime(.0001,audio.currentTime);gain.gain.exponentialRampToValueAtTime(.035,audio.currentTime+.12);gain.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+1.6);osc.connect(gain);gain.connect(audio.destination);osc.start();osc.stop(audio.currentTime+1.7)},620);playing=true;$('#musicBtn').textContent='♫ music: on';$('#musicBtn').setAttribute('aria-pressed','true')}
+function stopMusic(){clearInterval(timer);playing=false;$('#musicBtn').textContent='♫ music: off';$('#musicBtn').setAttribute('aria-pressed','false')}
+$('#musicBtn').onclick=()=>playing?stopMusic():startMusic();
+setTimeout(()=>{$('#typing').textContent='> compiling birthday wishes... done ✓'},900);
+</script>
+</body></html>
